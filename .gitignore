@@ -1,0 +1,7 @@
+.venv/
+vm/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
